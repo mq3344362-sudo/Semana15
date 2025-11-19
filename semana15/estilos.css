@@ -1,0 +1,82 @@
+        * {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .bg-custom {
+            background: linear-gradient(135deg, #003c33 0%, #00695c 100%);
+        }
+        
+        .text-custom {
+            color: #004d40;
+        }
+        
+        .btn-custom {
+            background-color: #004d40;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-custom:hover {
+            background-color: #00695c;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0, 77, 64, 0.3);
+        }
+        
+        .card-custom {
+            transition: all 0.3s ease;
+        }
+        
+        .card-custom:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: white;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .footer-custom {
+            background-color: #003c33;
+            color: #e0f2f1;
+        }
+        
+        .input-custom:focus {
+            outline: none;
+            border-color: #004d40;
+            box-shadow: 0 0 0 3px rgba(0, 77, 64, 0.1);
+        }
+        
+        .section-title {
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, #004d40, #00695c);
+            border-radius: 2px;
+        }
+        i{
+            min-width: 65%;
+        }
